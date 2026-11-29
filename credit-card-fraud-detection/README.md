@@ -141,5 +141,5 @@ The dataset must be downloaded separately and made available at the path expecte
 - Develop an interactive fraud prediction interface.
 
 ## Author
-Chinmayee Shree N R/n
+Chinmayee Shree N R/
 Developed as a machine learning project exploring fraud detection, anomaly detection and classification of highly imbalanced transaction data.
