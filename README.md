@@ -41,6 +41,12 @@ Analysed learner engagement patterns across multiple runs of a Cyber Security MO
 
 **Tech:** R, R Markdown, Tidyverse, Data Visualisation
 
+### 8. Penguin Data Analysis Dashboard (Power BI)
+
+Created an interactive Power BI dashboard to explore penguin characteristics across different islands and species. The dashboard presents comparisons of body mass, flipper length, and other morphological measurements, with visual breakdowns by species, island, and sex.
+
+**Tech:** Microsoft Power BI, Data Visualisation, Data Analysis
+
 ## MSc Dissertation
 
 ### AI-Based Predictive Battery Monitoring for Rover Mission Operations
@@ -64,6 +70,6 @@ The project explored model performance on unseen batteries and the potential app
 
 ## About Me
 
-I am an MSc Data Science graduate with an academic background in Mathematics, Physics, and Computer Science. I am interested in applying machine learning and data science techniques to practical problems and continuing to develop my skills through hands-on projects.
+I am Chinmayee Shree, an MSc Data Science graduate with an academic background in Mathematics, Physics, and Computer Science. I am interested in applying machine learning and data science techniques to practical problems and continuing to develop my skills through hands-on projects.
 
 Thank you for visiting my portfolio!
