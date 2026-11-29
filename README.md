@@ -1,4 +1,4 @@
-# MSc Data Science Projects
+# Applied Data Science Projects
 
 Welcome to my Data Science portfolio! This repository contains projects completed during and alongside my MSc in Data Science, covering machine learning, deep learning, natural language processing, computer vision, and data analysis.
 
