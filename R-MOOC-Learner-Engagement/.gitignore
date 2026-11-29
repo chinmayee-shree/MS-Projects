@@ -1,1 +1,31 @@
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
 
+# R Markdown and knitr cache
+*_cache/
+*_files/
+*.utf8.md
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Data files
+data/
+*.csv
+*.xlsx
+*.zip
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment files
+.env
+
+# Optional: local renv library
+renv/library/
+renv/staging/
