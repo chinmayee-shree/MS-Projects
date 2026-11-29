@@ -45,11 +45,11 @@ These filters allow different subsets of the data to be examined interactively.
 
 ## 1. Average Body Mass by Island and Sex
 
-![Average Body Mass by Island and Sex](island-sex.png)
+![Average Body Mass by Island and Sex](results/figures/island-sex.png)
 
 ## 2. Penguin Distribution by Island and Species
 
-![Penguin Count by Island and Species](island-species.png)
+![Penguin Count by Island and Species](results/figures/island-species.png)
 
 ## Project Files
 
