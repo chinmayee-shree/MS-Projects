@@ -70,6 +70,6 @@ The project explored model performance on unseen batteries and the potential app
 
 ## About Me
 
-I am Chinmayee Shree, an MSc Data Science graduate with an academic background in Mathematics, Physics, and Computer Science. I am interested in applying machine learning and data science techniques to practical problems and continuing to develop my skills through hands-on projects.
+I am Chinmayee Shree N R, an MSc Data Science graduate with an academic background in Mathematics, Physics, and Computer Science. I am interested in applying machine learning and data science techniques to practical problems and continuing to develop my skills through hands-on projects.
 
 Thank you for visiting my portfolio!
