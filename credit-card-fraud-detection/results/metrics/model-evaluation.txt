@@ -1,1 +1,71 @@
+CREDIT CARD FRAUD DETECTION -SUMMARY
 
+Dataset
+
+Original transactions: 284,807
+Transactions after duplicate removal: 283,726
+Legitimate transactions: 283,253
+Fraudulent transactions: 473
+Input features: 30
+
+Chronological Data Split
+
+Training samples: 198,609
+Validation samples: 42,560
+Test samples: 42,557
+
+Training fraud cases: 366
+Validation fraud cases: 55
+Test fraud cases: 52
+
+VALIDATION MODEL COMPARISON
+
+Model               Precision  Recall   F1       PR-AUC   ROC-AUC
+
+Random Forest       1.0000     0.7818   0.8776   0.8623   0.9825
+XGBoost             0.9773     0.7818   0.8687   0.8387   0.9877
+Logistic Regression 0.9130     0.7636   0.8317   0.8374   0.9825
+LOF                 0.3875     0.5636   0.4593   0.2282   0.9606
+Autoencoder         0.1422     0.5273   0.2239   0.0845   0.9581
+Isolation Forest    0.0547     0.5091   0.0988   0.0351   0.9439
+
+Note: Thresholds were selected using validation data.
+The metrics above are validation results, not test results.
+
+SELECTED MODEL: RANDOM FOREST
+
+Algorithm: Random Forest Classifier
+Number of estimators: 200
+Maximum depth: 12
+Class weighting: Balanced
+Selected threshold: 0.37018047
+
+HELD-OUT TEST RESULTS
+
+Precision: 0.8864
+Recall: 0.7500
+F1-score: 0.8125
+PR-AUC: 0.7760
+ROC-AUC: 0.9775
+
+Confusion Matrix
+                 Predicted
+                 Normal  Fraud
+Actual Normal    42500   5
+Actual Fraud     13      39
+
+True Positives: 39
+True Negatives: 42,500
+False Positives: 5
+False Negatives: 13
+
+OBSERVATIONS
+
+- Random Forest achieved the highest validation F1-score.
+- XGBoost achieved the highest validation ROC-AUC.
+- Random Forest was selected for final test evaluation.
+- The selected model detected 39 out of 52 fraudulent test transactions.
+- Five legitimate transactions were incorrectly classified as fraudulent.
+- Thirteen fraudulent transactions were missed.
+
+The test set was kept separate from threshold selection.
