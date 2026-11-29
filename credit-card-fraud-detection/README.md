@@ -61,11 +61,11 @@ The model correctly identified 39 of the 52 fraudulent transactions in the test 
 
 ### Normal vs Fradulent Transactions (log scale)
 
-![Class Distribution](results/figures/class_distribution.png)
+![Class Distribution](results/figures/normal-vs-fradulent.png)
 
 ### Transaction Amount Distribution
 
-![Transaction Amount Distribution](results/figures/transaction_amount_distribution.png)
+![Transaction Amount Distribution](results/figures/amount-distribution-class.png)
 
 ### Model Comparison
 
