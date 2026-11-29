@@ -41,6 +41,20 @@ These filters allow different subsets of the data to be examined interactively.
 - Data Visualisation
 - Exploratory Data Analysis
 
+# Dashboard Screenshots
+
+This folder contains screenshots of the Power BI Penguin Dashboard.
+
+## Visualisations
+
+### 1. Island and Sex (`island-sex.png`)
+Shows the average body mass of penguins across different islands, grouped by sex.
+
+### 2. Island and Species (`island-species.png`)
+Shows the distribution of penguins across different islands, grouped by species.
+
+These screenshots provide a preview of the dashboard. For the interactive experience, open the `.pbix` file using Microsoft Power BI Desktop.
+
 ## Project Files
 
 ```text
